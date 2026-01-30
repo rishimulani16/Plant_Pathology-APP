@@ -1,3 +1,4 @@
+import 'package:plant_disease_detector/utils/colors.dart';
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
@@ -91,9 +92,9 @@ class _ScanScreenState extends State<ScanScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: backgroundColor,
+      backgroundColor: AppColors.background,
       appBar: AppBar(
-        backgroundColor: backgroundColor,
+        backgroundColor: AppColors.background,
         elevation: 0,
         title: const Text(
           'Scan Leaf',
@@ -115,7 +116,7 @@ class _ScanScreenState extends State<ScanScreen> {
             child: Container(
               margin: const EdgeInsets.all(20),
               decoration: BoxDecoration(
-                color: secondaryBackgroundColor,
+                color: AppColors.cardBackground,
                 borderRadius: BorderRadius.circular(20),
               ),
               child: _isLoading
@@ -148,7 +149,7 @@ class _ScanScreenState extends State<ScanScreen> {
             margin: const EdgeInsets.symmetric(horizontal: 40),
             height: 4,
             decoration: BoxDecoration(
-              color: secondaryBackgroundColor,
+              color: AppColors.cardBackground,
               borderRadius: BorderRadius.circular(2),
             ),
             child: FractionallySizedBox(
@@ -156,7 +157,7 @@ class _ScanScreenState extends State<ScanScreen> {
               widthFactor: _image != null ? 1.0 : 0.0,
               child: Container(
                 decoration: BoxDecoration(
-                  color: buttonColor,
+                  color: AppColors.primary,
                   borderRadius: BorderRadius.circular(2),
                 ),
               ),
@@ -176,7 +177,7 @@ class _ScanScreenState extends State<ScanScreen> {
                   height: 70,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: secondaryBackgroundColor,
+                    color: AppColors.cardBackground,
                     border: Border.all(color: Colors.grey[700]!, width: 2),
                   ),
                   child: const Icon(
@@ -195,7 +196,7 @@ class _ScanScreenState extends State<ScanScreen> {
                   height: 85,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: buttonColor,
+                    color: AppColors.primary,
                   ),
                   child: Icon(
                     _image != null ? Icons.check : Icons.camera_alt,
@@ -215,7 +216,7 @@ class _ScanScreenState extends State<ScanScreen> {
                   height: 70,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: secondaryBackgroundColor,
+                    color: AppColors.cardBackground,
                     border: Border.all(color: Colors.grey[700]!, width: 2),
                   ),
                   child: const Icon(

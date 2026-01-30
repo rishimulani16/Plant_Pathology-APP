@@ -1,3 +1,4 @@
+import 'package:plant_disease_detector/utils/colors.dart';
 import 'package:flutter/material.dart';
 import 'package:plant_disease_detector/utils/colors.dart';
 import 'package:plant_disease_detector/services/history_service.dart';
@@ -19,9 +20,9 @@ class _HistoryScreenState extends State<HistoryScreen> {
     final history = _historyService.history;
 
     return Scaffold(
-      backgroundColor: backgroundColor,
+      backgroundColor: AppColors.background,
       appBar: AppBar(
-        backgroundColor: backgroundColor,
+        backgroundColor: AppColors.background,
         elevation: 0,
         title: const Text(
           'Detection History',
@@ -91,7 +92,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
         margin: const EdgeInsets.only(bottom: 16),
         padding: const EdgeInsets.all(16),
         decoration: BoxDecoration(
-          color: secondaryBackgroundColor,
+          color: AppColors.cardBackground,
           borderRadius: BorderRadius.circular(16),
         ),
         child: Row(

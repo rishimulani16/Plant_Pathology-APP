@@ -1,3 +1,4 @@
+import 'package:plant_disease_detector/utils/colors.dart';
 import 'package:flutter/material.dart';
 import 'package:plant_disease_detector/utils/colors.dart';
 import 'package:plant_disease_detector/screens/login_screen.dart';
@@ -8,9 +9,9 @@ class ProfileScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: backgroundColor,
+      backgroundColor: AppColors.background,
       appBar: AppBar(
-        backgroundColor: backgroundColor,
+        backgroundColor: AppColors.background,
         elevation: 0,
         title: const Text(
           'Profile',
@@ -35,7 +36,7 @@ class ProfileScreen extends StatelessWidget {
                 height: 120,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: secondaryBackgroundColor,
+                  color: AppColors.cardBackground,
                   border: Border.all(
                     color: Colors.grey[700]!,
                     width: 3,
@@ -152,7 +153,7 @@ class ProfileScreen extends StatelessWidget {
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 18),
         decoration: BoxDecoration(
-          color: secondaryBackgroundColor,
+          color: AppColors.cardBackground,
           borderRadius: BorderRadius.circular(12),
         ),
         child: Row(
@@ -188,7 +189,7 @@ class ProfileScreen extends StatelessWidget {
     showDialog(
       context: context,
       builder: (context) => AlertDialog(
-        backgroundColor: secondaryBackgroundColor,
+        backgroundColor: AppColors.cardBackground,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(16),
         ),

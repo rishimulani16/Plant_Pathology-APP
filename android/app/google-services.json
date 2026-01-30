@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "853799840972",
+    "project_id": "plant-disease-detector-4e16a",
+    "storage_bucket": "plant-disease-detector-4e16a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853799840972:android:c1a70c616d10ec6773a669",
+        "android_client_info": {
+          "package_name": "com.example.plant_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDJiCAMLWI3Sdg-T-qd7DKSaOV75oIZYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

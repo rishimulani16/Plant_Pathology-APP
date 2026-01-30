@@ -1,3 +1,4 @@
+import 'package:plant_disease_detector/utils/colors.dart';
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:plant_disease_detector/utils/colors.dart';
@@ -21,9 +22,9 @@ class ResultScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: backgroundColor,
+      backgroundColor: AppColors.background,
       appBar: AppBar(
-        backgroundColor: backgroundColor,
+        backgroundColor: AppColors.background,
         elevation: 0,
         title: const Text(
           'Disease Detected',
@@ -49,7 +50,7 @@ class ResultScreen extends StatelessWidget {
                 width: double.infinity,
                 height: 280,
                 decoration: BoxDecoration(
-                  color: secondaryBackgroundColor,
+                  color: AppColors.cardBackground,
                   borderRadius: BorderRadius.circular(20),
                 ),
                 child: ClipRRect(
@@ -67,7 +68,7 @@ class ResultScreen extends StatelessWidget {
                 width: double.infinity,
                 padding: const EdgeInsets.all(24),
                 decoration: BoxDecoration(
-                  color: secondaryBackgroundColor,
+                  color: AppColors.cardBackground,
                   borderRadius: BorderRadius.circular(20),
                 ),
                 child: Column(
@@ -111,7 +112,7 @@ class ResultScreen extends StatelessWidget {
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(12),
                     ),
-                    backgroundColor: secondaryBackgroundColor,
+                    backgroundColor: AppColors.cardBackground,
                   ),
                   child: const Text(
                     'Retake',
@@ -150,7 +151,7 @@ class ResultScreen extends StatelessWidget {
                     );
                   },
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: buttonColor,
+                    backgroundColor: AppColors.primary,
                     foregroundColor: Colors.white,
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(12),
@@ -201,7 +202,7 @@ class ResultScreen extends StatelessWidget {
   void _showTreatmentOptions(BuildContext context) {
     showModalBottomSheet(
       context: context,
-      backgroundColor: secondaryBackgroundColor,
+      backgroundColor: AppColors.cardBackground,
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
       ),
@@ -246,7 +247,7 @@ class ResultScreen extends StatelessWidget {
                 child: ElevatedButton(
                   onPressed: () => Navigator.pop(context),
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: buttonColor,
+                    backgroundColor: AppColors.primary,
                     padding: const EdgeInsets.symmetric(vertical: 16),
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(12),
@@ -272,7 +273,7 @@ class ResultScreen extends StatelessWidget {
   Widget _buildTreatmentOption(String text, IconData icon) {
     return Row(
       children: [
-        Icon(icon, color: buttonColor, size: 24),
+        Icon(icon, color: AppColors.primary, size: 24),
         const SizedBox(width: 12),
         Expanded(
           child: Text(
